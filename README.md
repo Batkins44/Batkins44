@@ -20,3 +20,5 @@ Current private work includes a self-hosted personal portal, household automatio
 ## Working style
 
 I like systems that are understandable under pressure: explicit ownership, observable outcomes, useful automation, and documentation that matches reality.
+
+<!-- GitHub profile README -->
