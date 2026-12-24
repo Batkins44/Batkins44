@@ -1,12 +1,12 @@
 # Ben Atkins
 
-IT systems engineer building self-hosted tools, automation, and small games.
+Network engineer building self-hosted tools, automation, and small games.
 
 I work where practical infrastructure, clear operations, and playful software overlap. Most of my current household tooling and game work is private; the repositories below are the public, documented pieces.
 
 ## Selected public work
 
-- **[Personal site and portfolio](https://github.com/Batkins44/batkins44.github.io)** — an Astro site covering my IT background and hands-on DevOps learning path.
+- **[Personal site and portfolio](https://github.com/Batkins44/batkins.dev)** — an Astro site covering my IT background and hands-on DevOps learning path.
 - **[Jellyfin Docker](https://github.com/Batkins44/jellyfin-docker)** — a Docker Compose setup for a self-hosted media server with Hyper-V and Tailscale access.
 - **[Terraform AWS Web Server](https://github.com/Batkins44/terraform-aws-webserver)** — repeatable EC2 infrastructure with a full create, destroy, and rebuild cycle.
 - **[Flask CI Pipeline](https://github.com/Batkins44/flask-ci-pipeline)** — a small Flask API with automated tests and Docker builds in GitHub Actions.
@@ -15,7 +15,7 @@ I work where practical infrastructure, clear operations, and playful software ov
 
 ## Current work
 
-Current private work includes a self-hosted personal portal, household automation, and small Godot game prototypes. Earlier Nashville Software School capstones—**Puck Luck** and **Game Swap**—are preserved as active restoration candidates rather than discarded.
+Current private work includes household automation and small Godot game prototypes. Earlier Nashville Software School capstones—**Puck Luck** and **Game Swap**—are preserved as active restoration candidates rather than discarded.
 
 ## Working style
 
